@@ -12,6 +12,7 @@
     "@parcel/transformer-webmanifest": "^2.16.4",
     "http-server": "^14.1.1",
     "parcel": "^2.15.4",
+    "parcel-reporter-static-files-copy": "^1.5.3",
     "sass": "^1.83.0"
   }
 }
