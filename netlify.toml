@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Netlify serves the site from the domain root, so assets need "/" as their
+# public URL. `npm run build` uses "/daily-planner/" for subpath hosting.
+[build]
+  command = "npx parcel build src/index.html --public-url /"
+  publish = "dist"
