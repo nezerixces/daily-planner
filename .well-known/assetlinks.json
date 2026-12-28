@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.noto.planner",
+      "sha256_cert_fingerprints": [
+        "77:B9:F4:2A:94:F4:3A:36:B8:60:5B:21:1C:3E:62:21:88:FE:93:33:84:BE:E4:DB:B4:90:E0:94:7A:82:CD:A5"
+      ]
+    }
+  }
+]
